@@ -62,7 +62,7 @@
 			"chaotic": 0.7
 		}],
 		"cost_variance": 30,
-		"guarantees_roundstart_crewset": 1,
+		"guarantees_roundstart_crewset": 0,
 		"disable_distribution": 0,
 		"votable": 1,
 		"population_min": 0,
@@ -122,13 +122,13 @@
 		}],
 		"tag_multipliers":[{
 			"destructive": 0.25,
-			"crew_antag": 2,
+			"crew_antag": 0,
 			"chaotic": 0.1
 		}],
 		"population_min": 35,
 		"antag_divisor": 5,
 		"storyteller_type": 2,
-		"guarantees_roundstart_crewset": 1,
+		"guarantees_roundstart_crewset": 0,
 		"starting_point_multipliers":[{
 			"Mundane": 0,
 			"Moderate": 0,
@@ -150,11 +150,11 @@
 			"Ghostset": 6000
 		}],
 		"tag_multipliers":[{
-			"npc_antag": 4
+			"npc_antag": 0
 		}],
 		"population_min": 35,
 		"storyteller_type": 2,
-		"guarantees_roundstart_crewset": 1,
+		"guarantees_roundstart_crewset": 0,
 		"starting_point_multipliers":[{
 			"Mundane": 0.6,
 			"Moderate": 0.8,
@@ -176,7 +176,7 @@
 			"Ghostset": 20000
 		}],
 		"tag_multipliers":[{
-			"npc_antag": 0.3,
+			"npc_antag": 0,
 			"combat": 0.3,
 			"destructive": 0.3,
 			"chaotic": 0.1
