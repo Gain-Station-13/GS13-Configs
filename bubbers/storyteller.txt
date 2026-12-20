@@ -7,8 +7,8 @@
 MUNDANE_MIN_POP 0
 MODERATE_MIN_POP 0
 MAJOR_MIN_POP 0
-CREWSET_MIN_POP 0
-GHOSTSET_MIN_POP 0
+CREWSET_MIN_POP 999
+GHOSTSET_MIN_POP 999
 
 ## Disable storyteller crew antagonist creation after this many minutes. Values less than 0 means don't disable.
 DISALLOW_CREW_ANTAGS_TIME_THRESHOLD -1
