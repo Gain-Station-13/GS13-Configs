@@ -7,8 +7,8 @@
 			"Mundane": 1800,
 			"Moderate": 2700,
 			"Major": 16000,
-			"Crewset": 3200,
-			"Ghostset": 20000
+			"Crewset": 32000000000,
+			"Ghostset": 20000000000
 		}],
 		"tag_multipliers":[{
 			"combat": 0.3,
@@ -28,8 +28,8 @@
 			"Mundane": 1200,
 			"Moderate": 1800,
 			"Major": 10000,
-			"Crewset": 3000,
-			"Ghostset": 6800
+			"Crewset": 300000000000,
+			"Ghostset": 600000000800
 		}],
 		"tag_multipliers":[{
 			"combat": 0.6,
@@ -54,8 +54,8 @@
 			"Mundane": 1200,
 			"Moderate": 1800,
 			"Major": 7000,
-			"Crewset": 2400,
-			"Ghostset": 6000
+			"Crewset": 24000000000,
+			"Ghostset": 60000000000
 		}],
 		"roundstart_points_variance": 30,
 		"tag_multipliers":[{
@@ -78,8 +78,8 @@
 			"Mundane": 1800,
 			"Moderate": 1400,
 			"Major": 5500,
-			"Crewset": 2400,
-			"Ghostset": 6000
+			"Crewset": 24000000000,
+			"Ghostset": 6000000000000
 		}],
 		"tag_multipliers":[{
 			"destructive": 1.5
@@ -96,8 +96,8 @@
 			"Mundane": 1200,
 			"Moderate": 1300,
 			"Major": 4000,
-			"Crewset": 2000,
-			"Ghostset": 4800
+			"Crewset": 200000000000,
+			"Ghostset": 4800000000000
 		}],
 		"tag_multipliers":[{
 			"destructive": 0.7,
@@ -117,8 +117,8 @@
 			"Mundane": 1200,
 			"Moderate": 1800,
 			"Major": 8000,
-			"Crewset": 1950,
-			"Ghostset": 6500
+			"Crewset": 1950000000000,
+			"Ghostset": 6500000000000
 		}],
 		"tag_multipliers":[{
 			"destructive": 0.25,
@@ -133,7 +133,7 @@
 			"Mundane": 0,
 			"Moderate": 0,
 			"Major": 0,
-			"Crewset": 1,
+			"Crewset": 0,
 			"Ghostset": 0
 		}],
 		"event_repetition_multiplier": 1
@@ -146,8 +146,8 @@
 			"Mundane": 1200,
 			"Moderate": 1350,
 			"Major": 2850,
-			"Crewset": 2400,
-			"Ghostset": 6000
+			"Crewset": 240000000000,
+			"Ghostset": 6000000000000
 		}],
 		"tag_multipliers":[{
 			"npc_antag": 0
@@ -172,8 +172,8 @@
 			"Mundane": 1200,
 			"Moderate": 1600,
 			"Major": 16000,
-			"Crewset": 3200,
-			"Ghostset": 20000
+			"Crewset": 320000000000000,
+			"Ghostset": 2000000000000
 		}],
 		"tag_multipliers":[{
 			"npc_antag": 0,
